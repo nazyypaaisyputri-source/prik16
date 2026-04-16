@@ -3,7 +3,6 @@ using namespace std;
 
 int element[10];
 int nPanjang;
-int x;
 
 void input() {
     while (true) {
@@ -27,4 +26,12 @@ void input() {
     }
 }
 
-
+void bubbleSortArray() {
+    int pass = 1;
+    do {
+        for (int j = 0; j <= nPanjang - 1 - pass; j++) {
+            
+        }
+        pass++;
+    } while (pass <= nPanjang - 1);
+}
